@@ -562,6 +562,32 @@
     opacity:.4;
     letter-spacing:.05em;
   }
+  /* 2026-12-26 정리: 디자인은 그대로, 빈칸·줄바꿈·글씨만 */
+  .hero-sub, .section-head p, .card-desc, .about-text{ word-break:keep-all; }
+  .card .card-desc{ font-size:15px; opacity:.82; }
+  .card-tammi .card-desc{ opacity:.7; }
+  .bridge-list li{ font-size:14px; }
+  .section-head p{ opacity:.65; }
+  .card-med{ grid-column:1 / -1; min-height:0; }
+  /* Lowdown MCP 카드: 어디를 눌러도 lowdown.art2meta.com, 아래 링크들은 각자 주소로 */
+  .card-main{ color:inherit; text-decoration:none; }
+  .card-main::after{ content:""; position:absolute; inset:0; z-index:1; border-radius:32px; }
+  .card-main:focus-visible{ outline:none; }
+  .card-main:focus-visible::after{ outline:3px solid var(--neon); outline-offset:-6px; }
+  .card-lowdown .card-link{ position:relative; z-index:2; }
+  .card-lowdown:hover{ transform:translateY(-8px); box-shadow:0 30px 60px -20px rgba(38,33,63,.5); }
+  .card-med-inner{ gap:28px; }
+  .card-med .card-desc{ max-width:640px; }
+  .products{ padding-bottom:110px; }
+  .about{ padding-bottom:120px; }
+  @media (max-width: 880px){
+    .products{ padding-top:84px; padding-bottom:84px; }
+    .section-head{ margin-bottom:40px; }
+    .card{ padding:34px 28px; min-height:0; gap:28px; }
+    .card-tammi{ min-height:300px; }
+    .card-tammi-inner{ flex:1; }
+    .about{ padding-bottom:84px; }
+  }
 </style>
 </head>
 <body>
@@ -600,8 +626,8 @@
   <div class="hero-eyebrow">art2meta · object lab</div>
   <h1 class="hero-wordmark">ATOM</h1>
   <p class="hero-sub">
-    가장 작은 단위에서 시작해, 가장 사적인 이야기를 만듭니다.<br>
-    <strong>art2meta</strong>가 만드는 캐릭터와 서비스의 집합소.
+    사람에게는 이야기로, 에이전트에게는 기록으로.<br>
+    <strong>art2meta</strong>가 만드는 서비스와 관측 기록을 모았습니다.
   </p>
 
   <div class="scroll-hint">
@@ -662,7 +688,7 @@
     <div class="card card-lowdown">
       <div class="card-num">P.003</div>
       <div>
-        <div class="card-title">Lowdown MCP</div>
+        <div class="card-title"><a class="card-main" href="https://lowdown.art2meta.com">Lowdown MCP</a></div>
         <p class="card-desc">
           AI 에이전트가 쓰는 도구(MCP 서버)가 실제로 응답하는지, 언제 무엇이 바뀌었는지 매일 기록합니다.<br>
           점수도 순위도 매기지 않고, 날짜가 붙은 사실만 남깁니다.<br>
@@ -677,7 +703,7 @@
           <span class="tag">CC BY 4.0</span>
         </div>
         <div class="card-links">
-          <a class="card-link" href="https://lowdown.art2meta.com" target="_blank" rel="noopener">서버 조회 <span class="arrow">→</span></a>
+          <a class="card-link" href="https://lowdown.art2meta.com">서버 조회 <span class="arrow">→</span></a>
           <a class="card-link" href="https://petshopbros.github.io/lowdown-pages/reports/2026-11.html" target="_blank" rel="noopener">월간 보고서 <span class="arrow">→</span></a>
           <a class="card-link" href="https://github.com/PetShopBros/lowdown-data" target="_blank" rel="noopener">일일 리포트·데이터 <span class="arrow">→</span></a>
           <a class="card-link" href="https://github.com/PetShopBros/lowdown-proxy" target="_blank" rel="noopener">코드 <span class="arrow">→</span></a>
@@ -731,12 +757,11 @@
     <div class="about-label">About ATOM</div>
     <div class="about-text">
       ATOM은 <strong>art2meta</strong>의 실험실입니다.
-      손에 잡히지 않는 것들 — 성격, 운, 관계 — 을 캐릭터와 이야기로 번역하고,
-      이제는 AI 에이전트가 세계를 관찰하고 기록하는 방식까지 만듭니다.
-      사줍티는 사주와 MBTI로 사람을 읽고, tammi는 성격을 탐구하며,
-      Lowdown MCP와 Metaverse Bridge는 에이전트가 남긴 기록을 모으고,
-      Lowdown Med는 한국 의료AI 분야의 변화를 기록합니다.
-      사람에게는 이야기로, 에이전트에게는 기록으로.
+      사람을 위해서는 성격과 운을 캐릭터와 이야기로 풀고,
+      AI 에이전트를 위해서는 무엇이 언제 바뀌었는지 매일 기록합니다.
+      사줍티와 tammi는 나를 알아 가는 서비스입니다.
+      Lowdown MCP는 AI가 쓰는 도구를, Lowdown Med는 한국 의료AI 분야를 관측하고,
+      Metaverse Bridge는 에이전트가 가상 세계에 들어가 움직이게 합니다.
     </div>
   </div>
 </section>
